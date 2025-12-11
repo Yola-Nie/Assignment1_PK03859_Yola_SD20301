@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "AG-3",
+      "description": "AG-3 (Automatgevær 3) là phiên bản do Na Uy sản xuất dựa trên mẫu Heckler & Koch G3A5 nổi tiếng của Đức",
+      "motachitiet": "Với thân súng dài, đường nét kim loại sắc sảo và báng gỗ (hoặc polymer tùy phiên bản), AG‑3 mang đậm phong cách của những dòng súng trường chiến thuật thời kỳ Chiến Tranh Lạnh.",
+      "price": 30000,
+      "soluong": 50,
+      "imageUrl": "https://tse1.mm.bing.net/th/id/OIP.P-hvwmZo7RKCVNX5b97wzgHaDs?pid=Api&P=0&h=220"
+    },
+    {
+      "id": "2",
+      "name": "M1 Garand",
+      "description": "M1 Garand (còn gọi là U.S. Rifle, Caliber .30, M1) là súng trường bán tự động nổi tiếng của Mỹ.",
+      "motachitiet": "Thiết kế bán tự động giúp lính bắn nhanh hơn so với súng bolt‑action truyền thống. The M1 Garand Rifle Clip en-bloc đặc trưng: sau khi bắn hết 8 viên, clip sẽ bị đẩy ra — âm thanh “ping” khi đẩy clip ra là một ký hiệu rất đặc trưng của Garand. WW2 Weapons Khung gỗ chắc chắn, thiết kế cổ điển rất “di sản lịch sử”.",
+      "price": 2000,
+      "soluong": 120,
+      "imageUrl": "https://thecmp.org/wp-content/uploads/2025/04/CommercialM1Garand-w-1024x545.jpg"
+    },
+    {
+      "id": "3",
+      "name": "MPT‑76",
+      "description": "MPT là viết tắt từ tiếng Thổ Nhĩ Kỳ Milli Piyade Tüfeği — “Súng trường bộ binh quốc gia”",
+      "motachitiet": "Vỏ ngoài có khung bằng kim loại và polymer kết hợp, thiết kế để chịu được điều kiện khắc nghiệt. Súng dùng cơ chế khí xả piston hành trình ngắn (short‑stroke gas piston) và khóa nòng xoay (rotating bolt) – điều này giúp tăng độ tin cậy so với cơ chế trượt thông thường.",
+      "price": 1300,
+      "soluong": 300,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/MPT-76_Assault_Rifle.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Mk 14 Enhanced Battle Rifle",
+      "description": "Mk 14 EBR là biến thể hiện đại hóa của súng trường M14, được thiết kế để phục vụ vai trò designated marksman rifle (DMR) nhưng cũng có khả năng chiến đấu tầm trung (battle rifle).",
+      "motachitiet": "Có 4 rail Picatinny xung quanh nòng → dễ gắn ống ngắm, bipod, phụ kiện chiến thuật. Trang bị bipod Harris (chân chống), tẩu giảm lóe hoặc flash‑hider hiệu quả hơn so với M14 gốc.",
+      "price": 3400,
+      "soluong": 150,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/PEO_M14_EBR.jpg"
+    },
+    {
+      "id": "5",
+      "name": "FN SCAR‑H",
+      "description": "FN SCAR‑H (“Heavy”) là biến thể của dòng súng SCAR do FN Herstal (Bỉ) thiết kế, sử dụng đạn 7,62 × 51 mm NATO.",
+      "motachitiet": "Ngoài ra có SCAR‑H PR (Precision Rifle) — bản dành cho bắn chính xác / thiện xạ, được Quân đội Pháp chọn làm FPSA (Fusil de Précision Semi-Automatique).",
+      "price": 4000,
+      "soluong": 50,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/United_States_Navy_SEALs_121.jpg/1280px-United_States_Navy_SEALs_121.jpg"
+    },
+    {
+      "id": "6",
+      "name": "sadf",
+      "description": "daffds",
+      "motachitiet": "fsdafds",
+      "price": 6,
+      "soluong": 9,
+      "imageUrl": "http//:"
+    }
+  ]
+}
